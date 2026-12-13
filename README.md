@@ -12,25 +12,21 @@ An interactive **Power BI** capstone dashboard analyzing UK National Rail ticket
   - **Same-Day Bookings:** 44.3%
   - **Early Bookings:** 8%
 
-## Dashboard Pages
-1. **Overview:** Executive summary of tickets, revenue, punctuality, booking lead time, and revenue by journey status (*On Time*, *Delayed*, *Cancelled*).
-2. **Revenue & Routes:** Revenue and performance analysis across key routes and stations (*London*, *Manchester*, *York*, *Edinburgh*).
-3. **Tickets & Customers:** Breakdown of ticket types, booking channels, and passenger booking patterns.
-4. **Performance & Refunds:** Punctuality tracking, delay analysis, cancellations, and refund metrics.
-5. **Forecast:** Demand and performance forecasting for upcoming periods.
+## Dashboard Pages & Structure
+1. **Overview:** Executive summary of total tickets, revenue, punctuality rate, booking lead time snapshot, and revenue breakdown by journey status (*On Time*, *Delayed*, *Cancelled*).
+2. **Revenue & Routes:** Deep dive into revenue generation across major stations and routes (including *London*, *Manchester*, *York*, and *Edinburgh*).
+3. **Tickets & Customers:** Analysis of ticket types, booking channels, and customer purchasing behavior.
+4. **Performance & Refunds:** Evaluation of service punctuality, delay causes, cancellations, and refund impact.
+5. **Forecast:** Predictive trends and demand forecasting for upcoming travel periods.
 
 ## Tools & Skills Applied
-- **Power BI Desktop:** Interactive visuals, KPI cards, page navigation, and report design
-- **Power Query:** Data cleaning and transformation
-- **DAX:** Custom measures and analytical calculations
+- **Power BI Desktop:** Interactive report design, custom navigation buttons, KPI cards, and data visualization.
+- **Power Query:** Data cleaning, transformation, and preparation.
+- **DAX (Data Analysis Expressions):** Custom measures for revenue, punctuality percentages, lead-time metrics, and journey status breakdowns.
 
-## Dashboard Previews
-![Overview](%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%2013-12-2026%20185008.png)
-![Revenue & Routes](%D9%84%D8%B7%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%2013-12-2026%20185031.png)
-![Tickets & Customers](%D9%84%D8%B7%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%2013-12-2026%20185053.png)
-![Performance & Refunds](%D9%84%D8%B7%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%2013-12-2026%20185112.png)
-![Forecast](%D9%84%D8%B7%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%2013-12-2026%20185129.png)
+## Dashboard Preview
+![UK National Rail Dashboard Overview](overview.png)
 
-## How to Use
-1. Download `2-UK_Train_Rides_PowerBI_Dashboard (1).pbix` from this repository.
-2. Open it in **Power BI Desktop** to explore all interactive pages and filters.
+## How to View & Use
+1. Download the Power BI file (`.pbix` or `.pbit`) from this repository.
+2. Open it using **Power BI Desktop** to explore the interactive pages and filters.
